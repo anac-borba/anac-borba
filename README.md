@@ -2,7 +2,15 @@
 
 Estudante de Engenharia de Computação em Goiânia.
 
-[Portfólio](https://anac-borba.github.io) · [LinkedIn](https://www.linkedin.com/in/anaalcantara03/) · [E-mail](mailto:anaclaraborbaa@gmail.com)
+[Portfólio](https://anac-borba.github.io) · [LinkedIn](https://www.linkedin.com/in/anaalcantara03/) · [Currículo](https://anac-borba.github.io/curriculo-ana-clara-alcantara.pdf) · [E-mail](mailto:anaclaraborbaa@gmail.com)
+
+## Sobre mim
+
+- 🔭 Trabalhando em três ferramentas para cinema: pré-visualização de cenas em 3D, comparador de continuidade e gerador de LUT
+- 🌱 Estudando integração com LLMs e como medir se a resposta de uma IA está certa
+- 💼 Estagiária de suporte técnico, onde uso MySQL no dia a dia
+- 💬 Pergunte sobre Open Finance, busca com IA e apps que funcionam offline
+- 🎬 Apaixonada por cinema, principalmente fotografia e efeitos visuais
 
 <h2>O que eu construí</h2>
 
@@ -69,6 +77,11 @@ Estudante de Engenharia de Computação em Goiânia.
 <td><img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white" alt="Git"> <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white" alt="GitHub Actions"> <img src="https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black" alt="Linux"></td>
 </tr>
 </table>
+
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=anac-borba&layout=compact&langs_count=8&locale=pt-br&hide_border=true&theme=github_dark">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anac-borba&layout=compact&langs_count=8&locale=pt-br&hide_border=true" alt="Linguagens mais usadas nos meus repositórios">
+</picture>
 
 <p>Cada repositório explica o que eu decidi, o que isso custou e onde o projeto ainda falha.</p>
 
