@@ -1,8 +1,8 @@
-<img src="assets/capa.jpg" width="100%" alt="Ana Clara Alcantara, Engenharia de Computação">
+# Ana Clara Alcantara
 
-<p>Trabalho com suporte técnico, então vejo todo dia onde um sistema confunde as pessoas. Fora dali, construo os meus: quase todos começaram com algo que me incomodava.</p>
+Estudante de Engenharia de Computação em Goiânia.
 
-<p><a href="https://anac-borba.github.io">Portfólio</a> · <a href="https://www.linkedin.com/in/anaalcantara03/">LinkedIn</a> · <a href="mailto:anaclaraborbaa@gmail.com">E-mail</a></p>
+[Portfólio](https://anac-borba.github.io) · [LinkedIn](https://www.linkedin.com/in/anaalcantara03/) · [E-mail](mailto:anaclaraborbaa@gmail.com)
 
 <h2>O que eu construí</h2>
 
@@ -42,6 +42,31 @@
 <p>Estudo fotografia de cinema por conta própria e queria saber de onde vem a luz de um plano. Você envia um quadro de filme e ele mede luz, contraste, paleta e composição.</p>
 <p><sub>JavaScript, Canvas</sub><br><a href="https://anac-borba.github.io/Analisador-de-Fotografia/">Abrir a demo</a> · <a href="https://github.com/anac-borba/Analisador-de-Fotografia">Código</a></p>
 </td>
+</tr>
+</table>
+
+<h2>Tecnologias</h2>
+
+<table>
+<tr>
+<td><b>Linguagens</b></td>
+<td><img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript"> <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/HTML-E34F26?logo=html5&logoColor=white" alt="HTML"> <img src="https://img.shields.io/badge/CSS-663399?logo=css&logoColor=white" alt="CSS"></td>
+</tr>
+<tr>
+<td><b>Front-end</b></td>
+<td><img src="https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black" alt="React"> <img src="https://img.shields.io/badge/Three.js-000000?logo=threedotjs&logoColor=white" alt="Three.js"> <img src="https://img.shields.io/badge/PWA-5A0FC8?logo=pwa&logoColor=white" alt="PWA"></td>
+</tr>
+<tr>
+<td><b>Back-end</b></td>
+<td><img src="https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white" alt="Node.js"> <img src="https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white" alt="FastAPI"></td>
+</tr>
+<tr>
+<td><b>Bancos de dados</b></td>
+<td><img src="https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white" alt="MySQL"> <img src="https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white" alt="SQLite"> <img src="https://img.shields.io/badge/Redis-FF4438?logo=redis&logoColor=white" alt="Redis"></td>
+</tr>
+<tr>
+<td><b>Ferramentas</b></td>
+<td><img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white" alt="Git"> <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white" alt="GitHub Actions"> <img src="https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black" alt="Linux"></td>
 </tr>
 </table>
 
