@@ -118,4 +118,4 @@ Estudante de Engenharia de Computação em Goiânia.
 
 <p>Cada repositório explica como o projeto funciona por dentro.</p>
 
-<p><i>Computer Engineering student in Brazil. Most projects have an English README and run in the browser: just open the demo.</i></p>
+<p><i>Computer Engineering student in Brazil. Every project has an English README, and most run in the browser: just open the demo.</i></p>
