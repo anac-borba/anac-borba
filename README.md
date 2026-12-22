@@ -6,7 +6,6 @@ Estudante de Engenharia de Computação em Goiânia.
 
 ## Sobre mim
 
-- 🔭 Trabalhando em três ferramentas para cinema: pré-visualização de cenas em 3D, comparador de continuidade e gerador de LUT
 - 🌱 Estudando integração com LLMs e como medir se a resposta de uma IA está certa
 - 💼 Estagiária de suporte técnico, onde uso MySQL no dia a dia
 - 💬 Pergunte sobre Open Finance, busca com IA e apps que funcionam offline
@@ -31,24 +30,52 @@ Estudante de Engenharia de Computação em Goiânia.
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://anac-borba.github.io/kv-raft/"><img src="assets/kvraft.jpg" width="100%" alt="Tela do projeto KV Raft"></a>
+<h3>KV Raft</h3>
+<p>Um banco de dados que continua funcionando quando parte das máquinas cai. Escrevi o algoritmo Raft do zero em Go, e na demo você derruba os nós e vê os outros elegerem um novo líder.</p>
+<p><sub>Go, Raft, WebAssembly</sub><br><a href="https://anac-borba.github.io/kv-raft/">Abrir a demo</a> · <a href="https://github.com/anac-borba/kv-raft">Código</a></p>
+</td>
+<td width="50%" valign="top">
 <a href="https://github.com/anac-borba/render-farm"><img src="assets/render.jpg" width="100%" alt="Tela do projeto Render farm"></a>
 <h3>Render farm</h3>
 <p>Divide uma animação do Blender entre vários computadores. Na demonstração, uma das máquinas é derrubada no meio do trabalho, e outra termina os quadros dela sem perder nem repetir nenhum.</p>
 <p><sub>Python, FastAPI, SQLite</sub><br><a href="https://github.com/anac-borba/render-farm">Código</a></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
-<a href="https://github.com/anac-borba/monitor-de-erros"><img src="assets/monitor.jpg" width="100%" alt="Tela do projeto Monitor de erros"></a>
-<h3>Monitor de erros</h3>
-<p>Quando um site quebra no navegador de alguém, quem fez quase nunca fica sabendo. Este avisa, junta os erros de mesma causa e apaga CPF e e-mail antes de gravar.</p>
-<p><sub>TypeScript, Node, SQLite</sub><br><a href="https://github.com/anac-borba/monitor-de-erros">Código</a></p>
+<a href="https://anac-borba.github.io/Previs-3D/"><img src="assets/previs.jpg" width="100%" alt="Tela do projeto Previs 3D"></a>
+<h3>Previs 3D</h3>
+<p>Para planejar um plano antes de filmar. Você monta a cena, escolhe a lente e o sensor, e vê o enquadramento que a câmera de verdade faria. Os planos salvos viram um storyboard.</p>
+<p><sub>JavaScript, Three.js</sub><br><a href="https://anac-borba.github.io/Previs-3D/">Abrir a demo</a> · <a href="https://github.com/anac-borba/Previs-3D">Código</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://anac-borba.github.io/Comparador-de-Continuidade/"><img src="assets/continuidade.jpg" width="100%" alt="Tela do projeto Comparador de continuidade"></a>
+<h3>Comparador de continuidade</h3>
+<p>Compara dois takes do mesmo plano e aponta o que mudou: um objeto que sumiu, um figurino de outra cor, a câmera fora da marca. No exemplo incluído, encontra os quatro erros.</p>
+<p><sub>JavaScript, processamento de imagem</sub><br><a href="https://anac-borba.github.io/Comparador-de-Continuidade/">Abrir a demo</a> · <a href="https://github.com/anac-borba/Comparador-de-Continuidade">Código</a></p>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://anac-borba.github.io/Analisador-de-Fotografia/"><img src="assets/analisador.jpg" width="100%" alt="Tela do projeto Analisador de fotografia"></a></td>
 <td width="50%" valign="top">
+<a href="https://anac-borba.github.io/Gerador-de-LUT/"><img src="assets/lut.jpg" width="100%" alt="Tela do projeto Gerador de LUT"></a>
+<h3>Gerador de LUT</h3>
+<p>Copia as cores e o contraste de um quadro de referência e gera um arquivo .cube, que abre no DaVinci Resolve e no Premiere. A prévia roda em tempo real, até em vídeo.</p>
+<p><sub>JavaScript, WebGL2</sub><br><a href="https://anac-borba.github.io/Gerador-de-LUT/">Abrir a demo</a> · <a href="https://github.com/anac-borba/Gerador-de-LUT">Código</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://anac-borba.github.io/Analisador-de-Fotografia/"><img src="assets/analisador.jpg" width="100%" alt="Tela do projeto Analisador de fotografia"></a>
 <h3>Analisador de fotografia</h3>
 <p>Estudo fotografia de cinema por conta própria e queria saber de onde vem a luz de um plano. Você envia um quadro de filme e ele mede luz, contraste, paleta e composição.</p>
 <p><sub>JavaScript, Canvas</sub><br><a href="https://anac-borba.github.io/Analisador-de-Fotografia/">Abrir a demo</a> · <a href="https://github.com/anac-borba/Analisador-de-Fotografia">Código</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/anac-borba/monitor-de-erros"><img src="assets/monitor.jpg" width="100%" alt="Tela do projeto Monitor de erros"></a></td>
+<td width="50%" valign="top">
+<h3>Monitor de erros</h3>
+<p>Quando um site quebra no navegador de alguém, quem fez quase nunca fica sabendo. Este avisa, junta os erros de mesma causa e apaga CPF e e-mail antes de gravar.</p>
+<p><sub>TypeScript, Node, SQLite</sub><br><a href="https://github.com/anac-borba/monitor-de-erros">Código</a></p>
 </td>
 </tr>
 </table>
@@ -58,11 +85,11 @@ Estudante de Engenharia de Computação em Goiânia.
 <table>
 <tr>
 <td><b>Linguagens</b></td>
-<td><img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript"> <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/HTML-E34F26?logo=html5&logoColor=white" alt="HTML"> <img src="https://img.shields.io/badge/CSS-663399?logo=css&logoColor=white" alt="CSS"></td>
+<td><img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript"> <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white" alt="Go"> <img src="https://img.shields.io/badge/HTML-E34F26?logo=html5&logoColor=white" alt="HTML"> <img src="https://img.shields.io/badge/CSS-663399?logo=css&logoColor=white" alt="CSS"></td>
 </tr>
 <tr>
 <td><b>Front-end</b></td>
-<td><img src="https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black" alt="React"> <img src="https://img.shields.io/badge/Three.js-000000?logo=threedotjs&logoColor=white" alt="Three.js"> <img src="https://img.shields.io/badge/PWA-5A0FC8?logo=pwa&logoColor=white" alt="PWA"></td>
+<td><img src="https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black" alt="React"> <img src="https://img.shields.io/badge/Three.js-000000?logo=threedotjs&logoColor=white" alt="Three.js"> <img src="https://img.shields.io/badge/WebGL-990000?logo=webgl&logoColor=white" alt="WebGL"> <img src="https://img.shields.io/badge/WebAssembly-654FF0?logo=webassembly&logoColor=white" alt="WebAssembly"> <img src="https://img.shields.io/badge/PWA-5A0FC8?logo=pwa&logoColor=white" alt="PWA"></td>
 </tr>
 <tr>
 <td><b>Back-end</b></td>
@@ -83,6 +110,6 @@ Estudante de Engenharia de Computação em Goiânia.
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anac-borba&layout=compact&langs_count=8&locale=pt-br&hide_border=true" alt="Linguagens mais usadas nos meus repositórios">
 </picture>
 
-<p>Cada repositório explica o que eu decidi, o que isso custou e onde o projeto ainda falha.</p>
+<p>Cada repositório explica como o projeto funciona por dentro.</p>
 
-<p><i>Computer Engineering student in Brazil. Every project includes an English README.</i></p>
+<p><i>Computer Engineering student in Brazil. Most projects run in the browser, just open the demo.</i></p>
