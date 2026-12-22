@@ -85,7 +85,7 @@ Estudante de Engenharia de Computação em Goiânia.
 <table>
 <tr>
 <td><b>Linguagens</b></td>
-<td><img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript"> <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white" alt="Go"> <img src="https://img.shields.io/badge/HTML-E34F26?logo=html5&logoColor=white" alt="HTML"> <img src="https://img.shields.io/badge/CSS-663399?logo=css&logoColor=white" alt="CSS"></td>
+<td><img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript"> <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white" alt="Go"> <img src="https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=black" alt="C"> <img src="https://img.shields.io/badge/SQL-555555" alt="SQL"> <img src="https://img.shields.io/badge/HTML-E34F26?logo=html5&logoColor=white" alt="HTML"> <img src="https://img.shields.io/badge/CSS-663399?logo=css&logoColor=white" alt="CSS"></td>
 </tr>
 <tr>
 <td><b>Front-end</b></td>
