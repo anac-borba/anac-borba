@@ -1,37 +1,50 @@
-# Ana Clara Alcantara
+<img src="assets/capa.jpg" width="100%" alt="Ana Clara Alcantara, Engenharia de Computação">
 
-Estudante de Engenharia de Computação em Goiânia. Gosto de construir ferramentas completas, do problema ao teste, e de documentar as decisões. Procuro estágio em **desenvolvimento, IA ou TI**, de preferência remoto.
+<p>Trabalho com suporte técnico, então vejo todo dia onde um sistema confunde as pessoas. Fora dali, construo os meus: quase todos começaram com algo que me incomodava.</p>
 
-*Computer Engineering student from Brazil. I build small, complete tools: problem, tests, docs. Looking for a dev, AI or IT internship, remote preferred.*
+<p><a href="https://anac-borba.github.io">Portfólio</a> · <a href="https://www.linkedin.com/in/anaalcantara03/">LinkedIn</a> · <a href="mailto:anaclaraborbaa@gmail.com">E-mail</a></p>
 
-[Portfólio](https://anac-borba.github.io) · [LinkedIn](https://www.linkedin.com/in/anaalcantara03/) · [anaclaraborbaa@gmail.com](mailto:anaclaraborbaa@gmail.com)
+<h2>O que eu construí</h2>
 
-## Projetos
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://anac-borba.github.io/Tsumi/"><img src="assets/tsumi.jpg" width="100%" alt="Tela do projeto Tsumi"></a>
+<h3>Tsumi</h3>
+<p>Eu esquecia de lançar meus gastos na planilha. Então fiz um app que lê o extrato do banco sozinho, e só lê: ele não consegue mexer no dinheiro. O login com Face ID eu escrevi do zero, para entender como funciona por dentro.</p>
+<p><sub>TypeScript, Node, WebAuthn</sub><br><a href="https://anac-borba.github.io/Tsumi/">Abrir a demo</a> · <a href="https://github.com/anac-borba/Tsumi">Código</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://anac-borba.github.io/Sabi/"><img src="assets/sabi.jpg" width="100%" alt="Tela do projeto Sabi"></a>
+<h3>Sabi</h3>
+<p>No suporte, as respostas ficavam entre o Discord, planilhas e a cabeça de quem tinha mais experiência. O Sabi encontra o guia certo e mostra por que o escolheu. Em 26 perguntas inéditas, acertou entre os três primeiros em 96% delas.</p>
+<p><sub>React, TypeScript, BM25, embeddings</sub><br><a href="https://anac-borba.github.io/Sabi/">Abrir a demo</a> · <a href="https://github.com/anac-borba/Sabi">Código</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/anac-borba/render-farm"><img src="assets/render.jpg" width="100%" alt="Tela do projeto Render farm"></a>
+<h3>Render farm</h3>
+<p>Divide uma animação do Blender entre vários computadores. Na demonstração, uma das máquinas é derrubada no meio do trabalho, e outra termina os quadros dela sem perder nem repetir nenhum.</p>
+<p><sub>Python, FastAPI, SQLite</sub><br><a href="https://github.com/anac-borba/render-farm">Código</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/anac-borba/monitor-de-erros"><img src="assets/monitor.jpg" width="100%" alt="Tela do projeto Monitor de erros"></a>
+<h3>Monitor de erros</h3>
+<p>Quando um site quebra no navegador de alguém, quem fez quase nunca fica sabendo. Este avisa, junta os erros de mesma causa e apaga CPF e e-mail antes de gravar.</p>
+<p><sub>TypeScript, Node, SQLite</sub><br><a href="https://github.com/anac-borba/monitor-de-erros">Código</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://anac-borba.github.io/Analisador-de-Fotografia/"><img src="assets/analisador.jpg" width="100%" alt="Tela do projeto Analisador de fotografia"></a></td>
+<td width="50%" valign="top">
+<h3>Analisador de fotografia</h3>
+<p>Estudo fotografia de cinema por conta própria e queria saber de onde vem a luz de um plano. Você envia um quadro de filme e ele mede luz, contraste, paleta e composição.</p>
+<p><sub>JavaScript, Canvas</sub><br><a href="https://anac-borba.github.io/Analisador-de-Fotografia/">Abrir a demo</a> · <a href="https://github.com/anac-borba/Analisador-de-Fotografia">Código</a></p>
+</td>
+</tr>
+</table>
 
-| Projeto | O que é | Tecnologias |
-|---|---|---|
-| [**Tsumi**](https://github.com/anac-borba/Tsumi) · [demo](https://anac-borba.github.io/Tsumi/) | Painel de finanças que lê o banco via Open Finance (somente leitura), com Face ID, PWA e testes de ponta a ponta | TypeScript, Node, WebAuthn, Redis |
-| [**Sabi**](https://github.com/anac-borba/Sabi) · [demo](https://anac-borba.github.io/Sabi/) | Base de conhecimento com busca híbrida (BM25 + embeddings no navegador) e IA para analistas de suporte | React, TypeScript, PWA, acessibilidade |
-| [**render-farm**](https://github.com/anac-borba/render-farm) | Renderização distribuída do Blender: reparte quadros entre máquinas e refaz o trabalho de quem cai | Python, FastAPI, sistemas distribuídos |
-| [**monitor-de-erros**](https://github.com/anac-borba/monitor-de-erros) | Monitor de erros na linha do Sentry: agrupa ocorrências e avisa regressões | TypeScript, Node, SDK em JavaScript |
-| [**Analisador de fotografia**](https://github.com/anac-borba/Analisador-de-Fotografia) · [demo](https://anac-borba.github.io/Analisador-de-Fotografia/) | Estuda a fotografia de filmes no navegador: proporção, composição, paleta, exposição e luz | JavaScript, Canvas |
+<p>Cada repositório explica o que eu decidi, o que isso custou e onde o projeto ainda falha.</p>
 
-Todos têm testes, CI no GitHub Actions e README com as decisões e os limites do projeto.
-
-## Tecnologias
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
-
-## Agora
-
-- Trabalho com suporte técnico, o que me ensina onde as pessoas travam em um sistema.
-- Estudando integração com LLMs e como medir se a resposta de uma IA está certa.
-
-⚡ Curiosidade: sou apaixonada por cinema, principalmente fotografia e efeitos visuais.
+<p><i>Computer Engineering student in Brazil. Every project includes an English README.</i></p>
