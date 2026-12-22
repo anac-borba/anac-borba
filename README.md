@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Ana Clara Alcântara</h1>
 <h3 align="center">I am passionate about data architecture.</h3>
 
-- 🔭 I’m currently working on [Opus](https://github.com/anac-borba/Opus)
+- 🔭 I’m currently working on [Tsumi](https://github.com/anac-borba/Tsumi)
 
 - 🌱 I’m currently learning **LLM integration, prompt engineering and building AI-powered apps**
 
