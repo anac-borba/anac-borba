@@ -32,8 +32,8 @@ Estudante de Engenharia de Computação em Goiânia.
 <td width="50%" valign="top">
 <a href="https://anac-borba.github.io/Espiral/"><img src="assets/espiral.jpg" width="100%" alt="Tela do projeto Espiral"></a>
 <h3>Espiral</h3>
-<p>Uma linguagem de programação em português inspirada em Outer Wilds. Os programas rodam em um loop temporal, em que tudo se perde no fim da volta, menos o que você manda lembrar. O compilador e a máquina virtual são próprios.</p>
-<p><sub>TypeScript, compiladores, máquina virtual</sub><br><a href="https://anac-borba.github.io/Espiral/">Abrir a demo</a> · <a href="https://github.com/anac-borba/Espiral">Código</a></p>
+<p>Uma linguagem de programação em português inspirada em Outer Wilds. Os programas rodam em um loop temporal, em que tudo se perde no fim da volta, menos o que você manda lembrar. Tem compilador e máquina virtual próprios, extensão para o VS Code e um tutorial em oito planetas.</p>
+<p><sub>TypeScript, compiladores, máquina virtual, LSP</sub><br><a href="https://anac-borba.github.io/Espiral/">Abrir a demo</a> · <a href="https://github.com/anac-borba/Espiral">Código</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://anac-borba.github.io/kv-raft/"><img src="assets/kvraft.jpg" width="100%" alt="Tela do projeto KV Raft"></a>
