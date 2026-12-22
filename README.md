@@ -1,4 +1,4 @@
-# Ana Clara Alcantara
+# Ana Clara Alcântara
 
 Estudante de Engenharia de Computação em Goiânia.
 
