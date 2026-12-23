@@ -1,7 +1,6 @@
-<picture>
-<source media="(prefers-color-scheme: light)" srcset="assets/banner-claro.png">
-<img src="assets/banner-escuro.png" width="100%" alt="Ana Clara Alcântara: Engenharia de Computação na UFG. Sistemas distribuídos, compiladores e ferramentas para cinema.">
-</picture>
+# Ana Clara Alcântara
+
+Engenharia de Computação na UFG. Sistemas distribuídos, compiladores e ferramentas para cinema.
 
 [Portfólio](https://anac-borba.github.io) · [LinkedIn](https://www.linkedin.com/in/anaalcantara03/) · [Currículo](https://anac-borba.github.io/curriculo-ana-clara-alcantara.pdf) · [E-mail](mailto:anaclaraborbaa@gmail.com)
 
