@@ -16,7 +16,7 @@ Estudante de Engenharia de Computação em Goiânia.
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://anac-borba.github.io/Cora/"><img src="assets/cora.jpg" width="100%" alt="Tela do projeto Cora"></a>
+<a href="https://anac-borba.github.io/Cora/"><img src="assets/cora-v2.jpg" width="100%" alt="Tela do projeto Cora"></a>
 <h3>Cora</h3>
 <p>Eu esquecia de lançar meus gastos na planilha. Então fiz um app que lê o extrato do banco sozinho, e só lê: ele não consegue mexer no dinheiro. O login com Face ID eu escrevi do zero, para entender como funciona por dentro.</p>
 <p><sub>TypeScript, Node, WebAuthn</sub><br><a href="https://anac-borba.github.io/Cora/">Abrir a demo</a> · <a href="https://github.com/anac-borba/Cora">Código</a></p>
