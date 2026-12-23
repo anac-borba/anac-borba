@@ -2,7 +2,7 @@
 
 Engenharia de Computação na UFG. Sistemas distribuídos, compiladores e ferramentas para cinema.
 
-[Portfólio](https://anac-borba.github.io) · [LinkedIn](https://www.linkedin.com/in/anaalcantara03/) · [Currículo](https://anac-borba.github.io/curriculo-ana-clara-alcantara.pdf) · [E-mail](mailto:anaclaraborbaa@gmail.com)
+[Baixar currículo](https://anac-borba.github.io/curriculo-ana-clara-alcantara.pdf)
 
 <table>
 <tr>
