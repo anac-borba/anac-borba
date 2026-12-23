@@ -22,10 +22,10 @@ Estudante de Engenharia de Computação em Goiânia.
 <p><sub>TypeScript, Node, WebAuthn</sub><br><a href="https://anac-borba.github.io/Tsumi/">Abrir a demo</a> · <a href="https://github.com/anac-borba/Tsumi">Código</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://anac-borba.github.io/Sabi/"><img src="assets/sabi.jpg" width="100%" alt="Tela do projeto Sabi"></a>
-<h3>Sabi</h3>
-<p>No suporte, as respostas ficavam entre o Discord, planilhas e a cabeça de quem tinha mais experiência. O Sabi encontra o guia certo e mostra por que o escolheu. Em 26 perguntas inéditas, acertou entre os três primeiros em 96% delas.</p>
-<p><sub>React, TypeScript, BM25, embeddings</sub><br><a href="https://anac-borba.github.io/Sabi/">Abrir a demo</a> · <a href="https://github.com/anac-borba/Sabi">Código</a></p>
+<a href="https://anac-borba.github.io/Vellum/"><img src="assets/vellum.jpg" width="100%" alt="Tela do projeto Vellum"></a>
+<h3>Vellum</h3>
+<p>No suporte, as respostas ficavam entre o Discord, planilhas e a cabeça de quem tinha mais experiência. O Vellum encontra o guia certo e mostra por que o escolheu. Em 26 perguntas inéditas, acertou entre os três primeiros em 96% delas.</p>
+<p><sub>React, TypeScript, BM25, embeddings</sub><br><a href="https://anac-borba.github.io/Vellum/">Abrir a demo</a> · <a href="https://github.com/anac-borba/Vellum">Código</a></p>
 </td>
 </tr>
 <tr>
