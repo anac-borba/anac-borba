@@ -4,6 +4,17 @@ Engenharia de Computação na UFG. Sistemas distribuídos, compiladores e ferram
 
 [Portfólio](https://anac-borba.github.io) · [LinkedIn](https://www.linkedin.com/in/anaalcantara03/) · [Currículo](https://anac-borba.github.io/curriculo-ana-clara-alcantara.pdf) · [E-mail](mailto:anaclaraborbaa@gmail.com)
 
+<table>
+<tr>
+<td width="50%"><h3>110×</h3>mais rápido: a <a href="https://github.com/anac-borba/Espiral">Espiral</a> compilando para WebAssembly</td>
+<td width="50%"><h3>100%</h3>das perguntas de teste com o guia certo entre os 3 primeiros no <a href="https://github.com/anac-borba/Vellum">Vellum</a></td>
+</tr>
+<tr>
+<td width="50%"><h3>Raft do zero</h3>um <a href="https://github.com/anac-borba/kv-raft">banco distribuído em Go</a> que sobrevive a quedas</td>
+<td width="50%"><h3>2 PRs</h3>no <a href="https://github.com/AcademySoftwareFoundation/OpenColorIO">OpenColorIO</a>, usado por estúdios de cinema</td>
+</tr>
+</table>
+
 ## Sobre mim
 
 - 🌱 Estudando integração com LLMs e como medir se a resposta de uma IA está certa
@@ -61,21 +72,13 @@ Engenharia de Computação na UFG. Sistemas distribuídos, compiladores e ferram
 
 <h3>🎬 O projeto Lumière</h3>
 
-<table>
-<tr>
-<td width="50%" valign="top"><a href="https://anac-borba.github.io/projeto-lumiere/"><img src="assets/lumiere.jpg" width="100%" alt="As quatro ferramentas do projeto Lumière"></a></td>
-<td width="50%" valign="top">
-<p>Quatro ferramentas de cinema que rodam no navegador, na ordem em que um filme é feito:</p>
-<ol>
-<li><a href="https://anac-borba.github.io/Previs-3D/"><b>Previs 3D</b></a>: o enquadramento exato de uma lente e um sensor reais, antes de filmar.</li>
-<li><a href="https://anac-borba.github.io/Comparador-de-Continuidade/"><b>Continuidade</b></a>: alinha dois takes e aponta o que mudou entre eles.</li>
-<li><a href="https://anac-borba.github.io/Analisador-de-Fotografia/"><b>Analisador de fotografia</b></a>: mede luz, paleta e composição de um quadro.</li>
-<li><a href="https://anac-borba.github.io/Gerador-de-LUT/"><b>Gerador de LUT</b></a>: copia o visual de uma referência e exporta para o DaVinci Resolve.</li>
-</ol>
+<a href="https://anac-borba.github.io/projeto-lumiere/"><img src="assets/lumiere-ferramentas.png" width="100%" alt="As quatro ferramentas do projeto Lumière"></a>
+
+<p>Quatro ferramentas de cinema que rodam no navegador, da pré-produção à cor final.</p>
+
+<p><a href="https://anac-borba.github.io/Previs-3D/">Previs 3D</a> · <a href="https://anac-borba.github.io/Comparador-de-Continuidade/">Continuidade</a> · <a href="https://anac-borba.github.io/Analisador-de-Fotografia/">Analisador de fotografia</a> · <a href="https://anac-borba.github.io/Gerador-de-LUT/">Gerador de LUT</a></p>
+
 <p><sub>JavaScript, Three.js, WebGL2, visão computacional</sub><br><a href="https://anac-borba.github.io/projeto-lumiere/">Ver o projeto completo</a></p>
-</td>
-</tr>
-</table>
 
 <h2>Código aberto</h2>
 
