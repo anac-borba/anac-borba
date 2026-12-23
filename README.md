@@ -1,13 +1,15 @@
-# Ana Clara Alcântara
-
-Estudante de Engenharia de Computação em Goiânia.
+<picture>
+<source media="(prefers-color-scheme: light)" srcset="assets/banner-claro.png">
+<img src="assets/banner-escuro.png" width="100%" alt="Ana Clara Alcântara: Engenharia de Computação na UFG. Sistemas distribuídos, compiladores e ferramentas para cinema.">
+</picture>
 
 [Portfólio](https://anac-borba.github.io) · [LinkedIn](https://www.linkedin.com/in/anaalcantara03/) · [Currículo](https://anac-borba.github.io/curriculo-ana-clara-alcantara.pdf) · [E-mail](mailto:anaclaraborbaa@gmail.com)
 
 ## Sobre mim
 
 - 🌱 Estudando integração com LLMs e como medir se a resposta de uma IA está certa
-- 💼 Estagiária de suporte técnico, onde uso MySQL no dia a dia
+- 💼 Estagiária de suporte técnico na Auvo desde julho de 2026: cerca de 15 atendimentos por dia, CSAT acima de 90% e MySQL no dia a dia
+- 🔎 Procurando estágio em desenvolvimento, IA ou TI, de preferência remoto
 - 💬 Pergunte sobre Open Finance, busca com IA e apps que funcionam offline
 - 🎬 Apaixonada por cinema, principalmente fotografia e efeitos visuais
 
@@ -24,50 +26,22 @@ Estudante de Engenharia de Computação em Goiânia.
 <td width="50%" valign="top">
 <a href="https://anac-borba.github.io/Vellum/"><img src="assets/vellum.jpg" width="100%" alt="Tela do projeto Vellum"></a>
 <h3>Vellum</h3>
-<p>No suporte, as respostas ficavam entre o Discord, planilhas e a cabeça de quem tinha mais experiência. O Vellum encontra o guia certo e mostra por que o escolheu. Em 26 perguntas inéditas, acertou entre os três primeiros em 96% delas.</p>
+<p>No suporte, as respostas ficavam entre o Discord, planilhas e a cabeça de quem tinha mais experiência. O Vellum encontra o guia certo e mostra por que o escolheu. Em 26 perguntas que ele nunca tinha visto, colocou o guia certo entre os três primeiros em todas.</p>
 <p><sub>React, TypeScript, BM25, embeddings</sub><br><a href="https://anac-borba.github.io/Vellum/">Abrir a demo</a> · <a href="https://github.com/anac-borba/Vellum">Código</a></p>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<a href="https://anac-borba.github.io/Espiral/"><img src="assets/espiral.jpg" width="100%" alt="Tela do projeto Espiral"></a>
-<h3>Espiral</h3>
-<p>Uma linguagem de programação em português inspirada em Outer Wilds. Os programas rodam em um loop temporal, em que tudo se perde no fim da volta, menos o que você manda lembrar. Tem compilador e máquina virtual próprios, extensão para o VS Code e um tutorial em oito planetas.</p>
-<p><sub>TypeScript, compiladores, máquina virtual, LSP</sub><br><a href="https://anac-borba.github.io/Espiral/">Abrir a demo</a> · <a href="https://github.com/anac-borba/Espiral">Código</a> · <a href="https://anac-borba.github.io/artigos/espiral/">Como fiz</a></p>
-</td>
 <td width="50%" valign="top">
 <a href="https://anac-borba.github.io/kv-raft/"><img src="assets/kvraft.jpg" width="100%" alt="Tela do projeto KV Raft"></a>
 <h3>KV Raft</h3>
 <p>Um banco de dados que continua funcionando quando parte das máquinas cai. Escrevi o algoritmo Raft do zero em Go, e na demo você derruba os nós e vê os outros elegerem um novo líder.</p>
 <p><sub>Go, Raft, WebAssembly</sub><br><a href="https://anac-borba.github.io/kv-raft/">Abrir a demo</a> · <a href="https://github.com/anac-borba/kv-raft">Código</a> · <a href="https://anac-borba.github.io/artigos/kv-raft/">Como fiz</a></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
-<a href="https://anac-borba.github.io/Previs-3D/"><img src="assets/previs.jpg" width="100%" alt="Tela do projeto Previs 3D"></a>
-<h3>Previs 3D</h3>
-<p>Para planejar um plano antes de filmar. Você monta a cena, escolhe a lente e o sensor, e vê o enquadramento que a câmera de verdade faria. Os planos salvos viram um storyboard.</p>
-<p><sub>JavaScript, Three.js</sub><br><a href="https://anac-borba.github.io/Previs-3D/">Abrir a demo</a> · <a href="https://github.com/anac-borba/Previs-3D">Código</a></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://anac-borba.github.io/Comparador-de-Continuidade/"><img src="assets/continuidade.jpg" width="100%" alt="Tela do projeto Comparador de continuidade"></a>
-<h3>Comparador de continuidade</h3>
-<p>Compara dois takes do mesmo plano e aponta o que mudou: um objeto que sumiu, um figurino de outra cor, a câmera fora da marca. No exemplo incluído, encontra os quatro erros.</p>
-<p><sub>JavaScript, processamento de imagem</sub><br><a href="https://anac-borba.github.io/Comparador-de-Continuidade/">Abrir a demo</a> · <a href="https://github.com/anac-borba/Comparador-de-Continuidade">Código</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://anac-borba.github.io/Gerador-de-LUT/"><img src="assets/lut.jpg" width="100%" alt="Tela do projeto Gerador de LUT"></a>
-<h3>Gerador de LUT</h3>
-<p>Copia as cores e o contraste de um quadro de referência e gera um arquivo .cube, que abre no DaVinci Resolve e no Premiere. A prévia roda em tempo real, até em vídeo.</p>
-<p><sub>JavaScript, WebGL2</sub><br><a href="https://anac-borba.github.io/Gerador-de-LUT/">Abrir a demo</a> · <a href="https://github.com/anac-borba/Gerador-de-LUT">Código</a></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://anac-borba.github.io/Analisador-de-Fotografia/"><img src="assets/analisador.jpg" width="100%" alt="Tela do projeto Analisador de fotografia"></a>
-<h3>Analisador de fotografia</h3>
-<p>Estudo fotografia de cinema por conta própria e queria saber de onde vem a luz de um plano. Você envia um quadro de filme e ele mede luz, contraste, paleta e composição.</p>
-<p><sub>JavaScript, Canvas</sub><br><a href="https://anac-borba.github.io/Analisador-de-Fotografia/">Abrir a demo</a> · <a href="https://github.com/anac-borba/Analisador-de-Fotografia">Código</a></p>
+<a href="https://anac-borba.github.io/Espiral/"><img src="assets/espiral.jpg" width="100%" alt="Tela do projeto Espiral"></a>
+<h3>Espiral</h3>
+<p>Uma linguagem de programação em português inspirada em Outer Wilds. Os programas rodam em um loop temporal, em que tudo se perde no fim da volta, menos o que você manda lembrar. Tem compilador e máquina virtual próprios, um segundo compilador que gera WebAssembly cerca de 110 vezes mais rápido e uma extensão publicada no VS Code Marketplace.</p>
+<p><sub>TypeScript, compiladores, máquina virtual, WebAssembly, LSP</sub><br><a href="https://anac-borba.github.io/Espiral/">Abrir a demo</a> · <a href="https://github.com/anac-borba/Espiral">Código</a> · <a href="https://anac-borba.github.io/artigos/espiral/">Como fiz</a></p>
 </td>
 </tr>
 <tr>
@@ -85,6 +59,31 @@ Estudante de Engenharia de Computação em Goiânia.
 </td>
 </tr>
 </table>
+
+<h3>🎬 O projeto Lumière</h3>
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://anac-borba.github.io/projeto-lumiere/"><img src="assets/lumiere.jpg" width="100%" alt="As quatro ferramentas do projeto Lumière"></a></td>
+<td width="50%" valign="top">
+<p>Quatro ferramentas de cinema que rodam no navegador, na ordem em que um filme é feito:</p>
+<ol>
+<li><a href="https://anac-borba.github.io/Previs-3D/"><b>Previs 3D</b></a>: o enquadramento exato de uma lente e um sensor reais, antes de filmar.</li>
+<li><a href="https://anac-borba.github.io/Comparador-de-Continuidade/"><b>Continuidade</b></a>: alinha dois takes e aponta o que mudou entre eles.</li>
+<li><a href="https://anac-borba.github.io/Analisador-de-Fotografia/"><b>Analisador de fotografia</b></a>: mede luz, paleta e composição de um quadro.</li>
+<li><a href="https://anac-borba.github.io/Gerador-de-LUT/"><b>Gerador de LUT</b></a>: copia o visual de uma referência e exporta para o DaVinci Resolve.</li>
+</ol>
+<p><sub>JavaScript, Three.js, WebGL2, visão computacional</sub><br><a href="https://anac-borba.github.io/projeto-lumiere/">Ver o projeto completo</a></p>
+</td>
+</tr>
+</table>
+
+<h2>Código aberto</h2>
+
+<ul>
+<li><a href="https://github.com/AcademySoftwareFoundation/OpenColorIO"><b>OpenColorIO</b></a>, o padrão de gerenciamento de cor usado por estúdios de cinema e efeitos visuais: documentei as transformações embutidas (<a href="https://github.com/AcademySoftwareFoundation/OpenColorIO/pull/2382">#2382</a>) e escrevi exemplos em Python e C++ do ColorSpaceMenuHelper (<a href="https://github.com/AcademySoftwareFoundation/OpenColorIO/pull/2384">#2384</a>).</li>
+<li><a href="https://marketplace.visualstudio.com/items?itemName=anac-borba.espiral-linguagem"><b>Extensão da Espiral</b></a> publicada no VS Code Marketplace, com realce de sintaxe, servidor de linguagem e depurador.</li>
+</ul>
 
 <h2>Tecnologias</h2>
 
