@@ -39,7 +39,7 @@ Estudante de Engenharia de Computação em Goiânia.
 <a href="https://anac-borba.github.io/kv-raft/"><img src="assets/kvraft.jpg" width="100%" alt="Tela do projeto KV Raft"></a>
 <h3>KV Raft</h3>
 <p>Um banco de dados que continua funcionando quando parte das máquinas cai. Escrevi o algoritmo Raft do zero em Go, e na demo você derruba os nós e vê os outros elegerem um novo líder.</p>
-<p><sub>Go, Raft, WebAssembly</sub><br><a href="https://anac-borba.github.io/kv-raft/">Abrir a demo</a> · <a href="https://github.com/anac-borba/kv-raft">Código</a></p>
+<p><sub>Go, Raft, WebAssembly</sub><br><a href="https://anac-borba.github.io/kv-raft/">Abrir a demo</a> · <a href="https://github.com/anac-borba/kv-raft">Código</a> · <a href="https://anac-borba.github.io/artigos/kv-raft/">Como fiz</a></p>
 </td>
 </tr>
 <tr>
@@ -75,13 +75,13 @@ Estudante de Engenharia de Computação em Goiânia.
 <a href="https://github.com/anac-borba/render-farm"><img src="assets/render.jpg" width="100%" alt="Tela do projeto Render farm"></a>
 <h3>Render farm</h3>
 <p>Divide uma animação do Blender entre vários computadores. Na demonstração, uma das máquinas é derrubada no meio do trabalho, e outra termina os quadros dela sem perder nem repetir nenhum.</p>
-<p><sub>Python, FastAPI, SQLite</sub><br><a href="https://github.com/anac-borba/render-farm">Código</a></p>
+<p><sub>Python, FastAPI, SQLite</sub><br><a href="https://anac-borba.github.io/render-farm/">Abrir a demo</a> · <a href="https://github.com/anac-borba/render-farm">Código</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/anac-borba/monitor-de-erros"><img src="assets/monitor.jpg" width="100%" alt="Tela do projeto Monitor de erros"></a>
 <h3>Monitor de erros</h3>
 <p>Quando um site quebra no navegador de alguém, quem fez quase nunca fica sabendo. Este avisa, junta os erros de mesma causa e apaga CPF e e-mail antes de gravar.</p>
-<p><sub>TypeScript, Node, SQLite</sub><br><a href="https://github.com/anac-borba/monitor-de-erros">Código</a></p>
+<p><sub>TypeScript, Node, SQLite</sub><br><a href="https://anac-borba.github.io/monitor-de-erros/">Abrir a demo</a> · <a href="https://github.com/anac-borba/monitor-de-erros">Código</a></p>
 </td>
 </tr>
 </table>
