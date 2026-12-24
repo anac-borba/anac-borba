@@ -7,7 +7,7 @@ Engenharia de Computação na UFG. Sistemas distribuídos, compiladores e ferram
 <table>
 <tr>
 <td width="50%"><h3>110×</h3>mais rápido: a <a href="https://github.com/anac-borba/Espiral">Espiral</a> compilando para WebAssembly</td>
-<td width="50%"><h3>100%</h3>das perguntas de teste com o guia certo entre os 3 primeiros no <a href="https://github.com/anac-borba/Vellum">Vellum</a></td>
+<td width="50%"><h3>100%</h3>das perguntas de teste com o guia certo entre os 3 primeiros no <a href="https://github.com/anac-borba/Corpora">Corpora</a></td>
 </tr>
 <tr>
 <td width="50%"><h3>Raft do zero</h3>um <a href="https://github.com/anac-borba/kv-raft">banco distribuído em Go</a> que sobrevive a quedas</td>
@@ -34,10 +34,10 @@ Engenharia de Computação na UFG. Sistemas distribuídos, compiladores e ferram
 <p><sub>TypeScript, Node, WebAuthn</sub><br><a href="https://anac-borba.github.io/Cora/">Abrir a demo</a> · <a href="https://github.com/anac-borba/Cora">Código</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://anac-borba.github.io/Vellum/"><img src="assets/vellum.jpg" width="100%" alt="Tela do projeto Vellum"></a>
-<h3>Vellum</h3>
-<p>No suporte, as respostas ficavam entre o Discord, planilhas e a cabeça de quem tinha mais experiência. O Vellum encontra o guia certo e mostra por que o escolheu. Em 26 perguntas que ele nunca tinha visto, colocou o guia certo entre os três primeiros em todas.</p>
-<p><sub>React, TypeScript, BM25, embeddings</sub><br><a href="https://anac-borba.github.io/Vellum/">Abrir a demo</a> · <a href="https://github.com/anac-borba/Vellum">Código</a></p>
+<a href="https://anac-borba.github.io/Corpora/"><img src="assets/corpora.jpg" width="100%" alt="Tela do projeto Corpora"></a>
+<h3>Corpora</h3>
+<p>No suporte, as respostas ficavam entre o Discord, planilhas e a cabeça de quem tinha mais experiência. O Corpora encontra o guia certo e mostra por que o escolheu. Em 26 perguntas que ele nunca tinha visto, colocou o guia certo entre os três primeiros em todas.</p>
+<p><sub>React, TypeScript, BM25, embeddings</sub><br><a href="https://anac-borba.github.io/Corpora/">Abrir a demo</a> · <a href="https://github.com/anac-borba/Corpora">Código</a></p>
 </td>
 </tr>
 <tr>
