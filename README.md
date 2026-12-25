@@ -1,6 +1,6 @@
 # Ana Clara Alcântara
 
-Estudante de Engenharia de Computação na UFG. Desenvolvo ferramentas para cinema, sistemas distribuídos e uma linguagem de programação.
+Desenvolvo sistemas distribuídos, aplicações com IA e ferramentas para cinema, com testes automatizados, integração contínua e demonstração pública. No suporte técnico da Auvo (SaaS), diagnostico problemas em produção com MySQL e atendo clientes diariamente.
 
 [Portfólio](https://anac-borba.github.io/) · [Currículo](https://anac-borba.github.io/curriculo-ana-clara-alcantara.pdf) · [LinkedIn](https://www.linkedin.com/in/anaalcantara03/) · [E-mail](mailto:anaclaraborbaa@gmail.com) · [English](README.en.md)
 
