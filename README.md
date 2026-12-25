@@ -78,7 +78,7 @@ Engenharia de Computação na UFG. Sistemas distribuídos, compiladores e ferram
 
 <p><a href="https://anac-borba.github.io/Previs-3D/">Previs 3D</a> · <a href="https://anac-borba.github.io/Comparador-de-Continuidade/">Continuidade</a> · <a href="https://anac-borba.github.io/Analisador-de-Fotografia/">Analisador de fotografia</a> · <a href="https://anac-borba.github.io/Gerador-de-LUT/">Gerador de LUT</a></p>
 
-<p><sub>JavaScript, Three.js, WebGL2, visão computacional</sub><br><a href="https://anac-borba.github.io/projeto-lumiere/">Ver o projeto completo</a></p>
+<p><sub>TypeScript, Three.js, WebGL2, visão computacional</sub><br><a href="https://anac-borba.github.io/projeto-lumiere/">Ver o projeto completo</a></p>
 
 <h2>Código aberto</h2>
 
