@@ -1,6 +1,6 @@
 # Ana Clara Alcântara
 
-Computer Engineering student at UFG, in Brazil. I build tools for film, distributed systems and a programming language.
+I build distributed systems, AI applications and filmmaking tools, with automated tests, CI and public demos. In technical support at Auvo (SaaS), I diagnose production issues with MySQL and work with customers every day.
 
 [Portfolio](https://anac-borba.github.io/en/) · [Résumé](https://anac-borba.github.io/resume-ana-clara-alcantara.pdf) · [LinkedIn](https://www.linkedin.com/in/anaalcantara03/) · [Email](mailto:anaclaraborbaa@gmail.com) · [Português](README.md)
 
