@@ -1,98 +1,93 @@
-<a href="https://anac-borba.github.io/en/"><img src="assets/capa.webp" width="100%" alt="Ana Clara Alcântara, with the 3D shapes of the projects"></a>
+# Ana Clara Alcântara
 
-<p align="center">Computer Engineering at UFG, Brazil. Distributed systems, compilers and tools for film.</p>
+Computer Engineering student at UFG, in Brazil. I build tools for film, distributed systems and a programming language.
 
-<p align="center"><a href="https://anac-borba.github.io/en/"><b>Portfolio</b></a> · <a href="https://anac-borba.github.io/resume-ana-clara-alcantara.pdf">Résumé</a> · <a href="https://www.linkedin.com/in/anaalcantara03/">LinkedIn</a> · <a href="mailto:anaclaraborbaa@gmail.com">Email</a> · <a href="README.md">Português</a></p>
+[Portfolio](https://anac-borba.github.io/en/) · [Résumé](https://anac-borba.github.io/resume-ana-clara-alcantara.pdf) · [LinkedIn](https://www.linkedin.com/in/anaalcantara03/) · [Email](mailto:anaclaraborbaa@gmail.com) · [Português](README.md)
 
 ## Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://anac-borba.github.io/en/projeto-lumiere/"><img src="assets/lumiere.webp" width="100%" alt="Cover of Lumière"></a>
+<a href="https://anac-borba.github.io/en/projeto-lumiere/"><img src="assets/lumiere.jpg" width="100%" alt="Screen of Lumière"></a>
 <h3>Lumière</h3>
-<p><sub><b>Film</b> · JavaScript, Python, OpenColorIO</sub></p>
-<p>Four tools that follow the image of a film, from pre-production to color grading.</p>
-<p><a href="https://anac-borba.github.io/en/projeto-lumiere/">Open</a> · <a href="https://github.com/anac-borba/Previs-3D">Previs 3D</a> · <a href="https://github.com/anac-borba/Comparador-de-Continuidade">Continuity</a> · <a href="https://github.com/anac-borba/Analisador-de-Fotografia">Analyzer</a> · <a href="https://github.com/anac-borba/Gerador-de-LUT">LUT generator</a></p>
+<p>Four tools that follow the image of a film, from pre-production to the final color.</p>
+<p><sub>JavaScript, Python, OpenColorIO</sub></p>
+<p><a href="https://anac-borba.github.io/en/projeto-lumiere/">Open</a> · <a href="https://github.com/anac-borba/Gerador-de-LUT">Code</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://anac-borba.github.io/Espiral/"><img src="assets/espiral.webp" width="100%" alt="Cover of Espiral"></a>
+<a href="https://anac-borba.github.io/Espiral/"><img src="assets/espiral.jpg" width="100%" alt="Screen of Espiral"></a>
 <h3>Espiral</h3>
-<p><sub><b>Programming language</b> · TypeScript, WebAssembly</sub></p>
-<p>A language in Portuguese that runs in a time loop, inspired by Outer Wilds. Its WebAssembly compiler reaches 110 times the speed of the virtual machine.</p>
+<p>A programming language in Portuguese that runs in a time loop, as in Outer Wilds.</p>
+<p><sub>TypeScript, WebAssembly</sub></p>
 <p><a href="https://anac-borba.github.io/Espiral/">Open</a> · <a href="https://github.com/anac-borba/Espiral">Code</a> · <a href="https://anac-borba.github.io/en/artigos/espiral/">Article</a> · <a href="https://marketplace.visualstudio.com/items?itemName=anac-borba.espiral-linguagem">VS Code</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://anac-borba.github.io/kv-raft/"><img src="assets/kvraft.webp" width="100%" alt="Cover of KV Raft"></a>
+<a href="https://anac-borba.github.io/kv-raft/"><img src="assets/kvraft.jpg" width="100%" alt="Screen of KV Raft"></a>
 <h3>KV Raft</h3>
-<p><sub><b>Database</b> · Go, WebAssembly</sub></p>
-<p>A database that keeps working when a machine goes down, with the Raft algorithm written from scratch.</p>
+<p>A distributed database that keeps on working when one of its machines goes down.</p>
+<p><sub>Go, WebAssembly</sub></p>
 <p><a href="https://anac-borba.github.io/kv-raft/">Open</a> · <a href="https://github.com/anac-borba/kv-raft">Code</a> · <a href="https://anac-borba.github.io/en/artigos/kv-raft/">Article</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://anac-borba.github.io/Cora/"><img src="assets/cora.webp" width="100%" alt="Cover of Cora"></a>
+<a href="https://anac-borba.github.io/Cora/"><img src="assets/cora.jpg" width="100%" alt="Screen of Cora"></a>
 <h3>Cora</h3>
-<p><sub><b>Personal finance</b> · TypeScript, WebAuthn, Open Finance</sub></p>
-<p>Gathers bank transactions and sorts them by category. Its Face ID login was also written from scratch.</p>
+<p>A finance app that gathers bank transactions and sorts all of them by category.</p>
+<p><sub>TypeScript, WebAuthn, Open Finance</sub></p>
 <p><a href="https://anac-borba.github.io/Cora/">Open</a> · <a href="https://github.com/anac-borba/Cora">Code</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://anac-borba.github.io/render-farm/"><img src="assets/renderfarm.webp" width="100%" alt="Cover of Render Farm"></a>
+<a href="https://anac-borba.github.io/render-farm/"><img src="assets/render-farm.jpg" width="100%" alt="Screen of Render Farm"></a>
 <h3>Render Farm</h3>
-<p><sub><b>Distributed systems</b> · Python, FastAPI, SQLite</sub></p>
-<p>Several computers render the same Blender animation. If one fails, the others take over.</p>
+<p>Several computers share one Blender animation. If one fails, another takes over.</p>
+<p><sub>Python, FastAPI, SQLite</sub></p>
 <p><a href="https://anac-borba.github.io/render-farm/">Open</a> · <a href="https://github.com/anac-borba/render-farm">Code</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://anac-borba.github.io/monitor-de-erros/"><img src="assets/monitor.webp" width="100%" alt="Cover of Monitor de Erros"></a>
+<a href="https://anac-borba.github.io/monitor-de-erros/"><img src="assets/monitor.jpg" width="100%" alt="Screen of Monitor de Erros"></a>
 <h3>Monitor de Erros</h3>
-<p><sub><b>Observability</b> · Node, TypeScript, AWS</sub></p>
-<p>Notices when a site breaks, groups matching errors and sends an alert. One version runs on AWS.</p>
+<p>Notices when a site breaks, groups matching errors and alerts whoever runs it.</p>
+<p><sub>TypeScript, Node, AWS</sub></p>
 <p><a href="https://anac-borba.github.io/monitor-de-erros/">Open</a> · <a href="https://github.com/anac-borba/monitor-de-erros">Code</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://anac-borba.github.io/Corpora/"><img src="assets/corpora.webp" width="100%" alt="Cover of Corpora"></a>
+<a href="https://anac-borba.github.io/Corpora/"><img src="assets/corpora.jpg" width="100%" alt="Screen of Corpora"></a>
 <h3>Corpora</h3>
-<p><sub><b>Artificial intelligence</b> · React, TypeScript, BM25, embeddings</sub></p>
-<p>A search that understands the question and explains each result.</p>
+<p>A knowledge base that understands the question and explains each one of its results.</p>
+<p><sub>React, TypeScript, embeddings</sub></p>
 <p><a href="https://anac-borba.github.io/Corpora/">Open</a> · <a href="https://github.com/anac-borba/Corpora">Code</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/anac-borba/defesas-web"><img src="assets/defesas.webp" width="100%" alt="Cover of Defesas Web"></a>
+<a href="https://github.com/anac-borba/defesas-web"><img src="assets/defesas-web.jpg" width="100%" alt="Screen of Defesas Web"></a>
 <h3>Defesas Web</h3>
-<p><sub><b>Security</b> · TypeScript, mutation testing</sub></p>
-<p>Ten defenses against common attacks. Each one is removed on purpose, and a test has to notice.</p>
+<p>Ten defenses against common attacks, each one with a test that proves it works.</p>
+<p><sub>TypeScript, mutation testing</sub></p>
 <p><a href="https://github.com/anac-borba/defesas-web">Code</a></p>
 </td>
 </tr>
 </table>
 
-Every project has an English README, and most of them run in the browser.
-
 ## Open source
 
-- **[OpenColorIO](https://github.com/AcademySoftwareFoundation/OpenColorIO)**, the color standard used by film and visual effects studios: documentation for the built-in transforms ([#2382](https://github.com/AcademySoftwareFoundation/OpenColorIO/pull/2382)) and Python and C++ examples for ColorSpaceMenuHelper ([#2384](https://github.com/AcademySoftwareFoundation/OpenColorIO/pull/2384)).
-- **cor-cinema**, the color library behind Lumière, published on [npm](https://www.npmjs.com/package/cor-cinema) and [PyPI](https://pypi.org/project/cor-cinema/).
-- **[Espiral extension](https://marketplace.visualstudio.com/items?itemName=anac-borba.espiral-linguagem)** for VS Code, with syntax highlighting, a language server and a debugger.
+- **[OpenColorIO](https://github.com/AcademySoftwareFoundation/OpenColorIO)**, the color standard of the film industry: documentation ([#2382](https://github.com/AcademySoftwareFoundation/OpenColorIO/pull/2382)) and examples in Python and C++ ([#2384](https://github.com/AcademySoftwareFoundation/OpenColorIO/pull/2384)).
+- **cor-cinema**, the color library behind Lumière, on [npm](https://www.npmjs.com/package/cor-cinema) and [PyPI](https://pypi.org/project/cor-cinema/).
+- **[Espiral extension](https://marketplace.visualstudio.com/items?itemName=anac-borba.espiral-linguagem)** for VS Code, with a language server and a debugger.
 
 ## About me
 
 - Looking for an internship in software development, AI or IT, preferably remote.
-- Technical support intern at Auvo since July 2026: about 15 cases a day, CSAT above 90% and MySQL every day.
-- Studying film on my own, mainly cinematography and visual effects. That is where Lumière comes from.
+- Working in technical support at Auvo since July 2026, with MySQL every day.
+- Studying film on my own, mainly cinematography and visual effects.
 
 ## Technologies
 
-| | |
-|---|---|
-| **Languages** | TypeScript, JavaScript, Python, Go, C, SQL |
-| **Front end** | React, Three.js, WebGL, WebAssembly, PWA |
-| **Back end and cloud** | Node.js, FastAPI, AWS |
-| **Databases** | MySQL, SQLite, Redis |
-| **Tools** | Git, GitHub Actions, Linux |
+- **Languages:** TypeScript, JavaScript, Python, Go, C and SQL
+- **Front end:** React, Three.js, WebGL, WebAssembly and PWA
+- **Back end:** Node.js, FastAPI, AWS, MySQL, SQLite and Redis
+- **Tools:** Git, GitHub Actions and Linux
