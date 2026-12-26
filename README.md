@@ -32,14 +32,21 @@ Desenvolvo sistemas distribuídos, aplicações com IA e ferramentas para cinema
 <p><a href="https://anac-borba.github.io/armazem-de-dados/">Abrir</a> · <a href="https://github.com/anac-borba/armazem-de-dados">Código</a></p>
 </td>
 <td width="50%" valign="top">
+<a href="https://anac-borba.github.io/cinema-em-dados/"><img src="assets/cinema.jpg" width="100%" alt="Tela do projeto Cinema em Dados"></a>
+<h3>Cinema em Dados</h3>
+<p>Mostra com quem cada diretor mais filmou, em 8.488 filmes do mundo todo.</p>
+<p><sub>SQL, dbt, DuckDB, Wikidata</sub></p>
+<p><a href="https://anac-borba.github.io/cinema-em-dados/">Abrir</a> · <a href="https://github.com/anac-borba/cinema-em-dados">Código</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://anac-borba.github.io/kv-raft/"><img src="assets/kvraft.jpg" width="100%" alt="Tela do projeto KV Raft"></a>
 <h3>KV Raft</h3>
 <p>Um banco de dados distribuído que continua funcionando quando uma máquina cai.</p>
 <p><sub>Go, WebAssembly</sub></p>
 <p><a href="https://anac-borba.github.io/kv-raft/">Abrir</a> · <a href="https://github.com/anac-borba/kv-raft">Código</a> · <a href="https://anac-borba.github.io/artigos/kv-raft/">Artigo</a></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://anac-borba.github.io/Cora/"><img src="assets/cora.jpg" width="100%" alt="Tela do projeto Cora"></a>
 <h3>Cora</h3>
@@ -47,6 +54,8 @@ Desenvolvo sistemas distribuídos, aplicações com IA e ferramentas para cinema
 <p><sub>TypeScript, WebAuthn, Open Finance</sub></p>
 <p><a href="https://anac-borba.github.io/Cora/">Abrir</a> · <a href="https://github.com/anac-borba/Cora">Código</a></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://anac-borba.github.io/render-farm/"><img src="assets/render-farm.jpg" width="100%" alt="Tela do projeto Render Farm"></a>
 <h3>Render Farm</h3>
@@ -54,8 +63,6 @@ Desenvolvo sistemas distribuídos, aplicações com IA e ferramentas para cinema
 <p><sub>Python, FastAPI, SQLite</sub></p>
 <p><a href="https://anac-borba.github.io/render-farm/">Abrir</a> · <a href="https://github.com/anac-borba/render-farm">Código</a></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://anac-borba.github.io/monitor-de-erros/"><img src="assets/monitor.jpg" width="100%" alt="Tela do projeto Monitor de Erros"></a>
 <h3>Monitor de Erros</h3>
@@ -63,6 +70,8 @@ Desenvolvo sistemas distribuídos, aplicações com IA e ferramentas para cinema
 <p><sub>TypeScript, Node, AWS</sub></p>
 <p><a href="https://anac-borba.github.io/monitor-de-erros/">Abrir</a> · <a href="https://github.com/anac-borba/monitor-de-erros">Código</a></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://anac-borba.github.io/Corpora/"><img src="assets/corpora.jpg" width="100%" alt="Tela do projeto Corpora"></a>
 <h3>Corpora</h3>
@@ -70,8 +79,6 @@ Desenvolvo sistemas distribuídos, aplicações com IA e ferramentas para cinema
 <p><sub>React, TypeScript, embeddings</sub></p>
 <p><a href="https://anac-borba.github.io/Corpora/">Abrir</a> · <a href="https://github.com/anac-borba/Corpora">Código</a></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/anac-borba/defesas-web"><img src="assets/defesas-web.jpg" width="100%" alt="Tela do projeto Defesas Web"></a>
 <h3>Defesas Web</h3>

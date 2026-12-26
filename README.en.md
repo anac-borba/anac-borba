@@ -32,14 +32,21 @@ I build distributed systems, AI applications and filmmaking tools, with automate
 <p><a href="https://anac-borba.github.io/armazem-de-dados/">Open</a> · <a href="https://github.com/anac-borba/armazem-de-dados">Code</a></p>
 </td>
 <td width="50%" valign="top">
+<a href="https://anac-borba.github.io/cinema-em-dados/"><img src="assets/cinema.jpg" width="100%" alt="Screen of Cinema in Data"></a>
+<h3>Cinema in Data</h3>
+<p>Shows who each director filmed with most, across 8,488 films from around the world.</p>
+<p><sub>SQL, dbt, DuckDB, Wikidata</sub></p>
+<p><a href="https://anac-borba.github.io/cinema-em-dados/">Open</a> · <a href="https://github.com/anac-borba/cinema-em-dados">Code</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://anac-borba.github.io/kv-raft/"><img src="assets/kvraft.jpg" width="100%" alt="Screen of KV Raft"></a>
 <h3>KV Raft</h3>
 <p>A distributed database that keeps on working when one of its machines goes down.</p>
 <p><sub>Go, WebAssembly</sub></p>
 <p><a href="https://anac-borba.github.io/kv-raft/">Open</a> · <a href="https://github.com/anac-borba/kv-raft">Code</a> · <a href="https://anac-borba.github.io/en/artigos/kv-raft/">Article</a></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://anac-borba.github.io/Cora/"><img src="assets/cora.jpg" width="100%" alt="Screen of Cora"></a>
 <h3>Cora</h3>
@@ -47,6 +54,8 @@ I build distributed systems, AI applications and filmmaking tools, with automate
 <p><sub>TypeScript, WebAuthn, Open Finance</sub></p>
 <p><a href="https://anac-borba.github.io/Cora/">Open</a> · <a href="https://github.com/anac-borba/Cora">Code</a></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://anac-borba.github.io/render-farm/"><img src="assets/render-farm.jpg" width="100%" alt="Screen of Render Farm"></a>
 <h3>Render Farm</h3>
@@ -54,8 +63,6 @@ I build distributed systems, AI applications and filmmaking tools, with automate
 <p><sub>Python, FastAPI, SQLite</sub></p>
 <p><a href="https://anac-borba.github.io/render-farm/">Open</a> · <a href="https://github.com/anac-borba/render-farm">Code</a></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://anac-borba.github.io/monitor-de-erros/"><img src="assets/monitor.jpg" width="100%" alt="Screen of Monitor de Erros"></a>
 <h3>Monitor de Erros</h3>
@@ -63,6 +70,8 @@ I build distributed systems, AI applications and filmmaking tools, with automate
 <p><sub>TypeScript, Node, AWS</sub></p>
 <p><a href="https://anac-borba.github.io/monitor-de-erros/">Open</a> · <a href="https://github.com/anac-borba/monitor-de-erros">Code</a></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://anac-borba.github.io/Corpora/"><img src="assets/corpora.jpg" width="100%" alt="Screen of Corpora"></a>
 <h3>Corpora</h3>
@@ -70,8 +79,6 @@ I build distributed systems, AI applications and filmmaking tools, with automate
 <p><sub>React, TypeScript, embeddings</sub></p>
 <p><a href="https://anac-borba.github.io/Corpora/">Open</a> · <a href="https://github.com/anac-borba/Corpora">Code</a></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/anac-borba/defesas-web"><img src="assets/defesas-web.jpg" width="100%" alt="Screen of Defesas Web"></a>
 <h3>Defesas Web</h3>
