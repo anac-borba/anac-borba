@@ -95,12 +95,6 @@ Desenvolvo sistemas distribuídos, aplicações com IA e ferramentas para cinema
 - **cor-cinema**, a biblioteca de cor do Lumière, no [npm](https://www.npmjs.com/package/cor-cinema) e no [PyPI](https://pypi.org/project/cor-cinema/).
 - **[Extensão da Espiral](https://marketplace.visualstudio.com/items?itemName=anac-borba.espiral-linguagem)** para o VS Code, com servidor de linguagem e depurador.
 
-## Sobre mim
-
-- Procuro estágio em desenvolvimento, IA ou TI, de preferência remoto.
-- Trabalho com suporte técnico na Auvo desde julho de 2026, com MySQL no dia a dia.
-- Estudo cinema por conta própria, principalmente fotografia e efeitos visuais.
-
 ## Tecnologias
 
 - **Linguagens:** TypeScript, JavaScript, Python, Go, C e SQL
