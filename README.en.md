@@ -27,7 +27,7 @@ I build distributed systems, AI applications and filmmaking tools, with automate
 <td width="50%" valign="top">
 <a href="https://anac-borba.github.io/armazem-de-dados/"><img src="assets/armazem.jpg" width="100%" alt="Screen of Data Warehouse"></a>
 <h3>Data Warehouse</h3>
-<p>Brings together data from four projects and shows in dashboards what none can answer alone.</p>
+<p>Brings together four projects and 24 million real telecom complaints in a single model, with dashboards.</p>
 <p><sub>SQL, dbt, DuckDB, Python</sub></p>
 <p><a href="https://anac-borba.github.io/armazem-de-dados/">Open</a> · <a href="https://github.com/anac-borba/armazem-de-dados">Code</a> · <a href="https://anac-borba.github.io/en/artigos/armazem/">Article</a> · <a href="https://anac-borba.github.io/video/armazem-en.mp4">Video</a></p>
 </td>
@@ -82,7 +82,7 @@ I build distributed systems, AI applications and filmmaking tools, with automate
 <td width="50%" valign="top">
 <a href="https://github.com/anac-borba/defesas-web"><img src="assets/defesas-web.jpg" width="100%" alt="Screen of Defesas Web"></a>
 <h3>Defesas Web</h3>
-<p>Ten defenses against common attacks, each one with a test that proves it works.</p>
+<p>Twelve defenses against common attacks, each one with a test that proves it works.</p>
 <p><sub>TypeScript, mutation testing</sub></p>
 <p><a href="https://github.com/anac-borba/defesas-web">Code</a></p>
 </td>

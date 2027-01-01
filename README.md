@@ -27,7 +27,7 @@ Desenvolvo sistemas distribuídos, aplicações com IA e ferramentas para cinema
 <td width="50%" valign="top">
 <a href="https://anac-borba.github.io/armazem-de-dados/"><img src="assets/armazem.jpg" width="100%" alt="Tela do projeto Armazém de Dados"></a>
 <h3>Armazém de Dados</h3>
-<p>Junta os dados de quatro projetos e mostra em painéis o que nenhum responde sozinho.</p>
+<p>Junta quatro projetos e 24 milhões de reclamações reais da Anatel num só modelo, com painéis.</p>
 <p><sub>SQL, dbt, DuckDB, Python</sub></p>
 <p><a href="https://anac-borba.github.io/armazem-de-dados/">Abrir</a> · <a href="https://github.com/anac-borba/armazem-de-dados">Código</a> · <a href="https://anac-borba.github.io/artigos/armazem/">Artigo</a> · <a href="https://anac-borba.github.io/video/armazem.mp4">Vídeo</a></p>
 </td>
@@ -82,7 +82,7 @@ Desenvolvo sistemas distribuídos, aplicações com IA e ferramentas para cinema
 <td width="50%" valign="top">
 <a href="https://github.com/anac-borba/defesas-web"><img src="assets/defesas-web.jpg" width="100%" alt="Tela do projeto Defesas Web"></a>
 <h3>Defesas Web</h3>
-<p>Dez defesas contra ataques comuns, cada uma com um teste que prova que funciona.</p>
+<p>Doze defesas contra ataques comuns, cada uma com um teste que prova que funciona.</p>
 <p><sub>TypeScript, teste de mutação</sub></p>
 <p><a href="https://github.com/anac-borba/defesas-web">Código</a></p>
 </td>
